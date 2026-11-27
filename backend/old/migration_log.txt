@@ -1,0 +1,11 @@
+Column tax_rate already exists in products
+Column return_policy_days already exists in products
+Column is_returnable already exists in products
+Column min_wholesale_quantity already exists in products
+Column allowed_delivery_types already exists in products
+Column tax_amount already exists in orders
+Executing: ALTER TABLE order_items ADD COLUMN tax_amount REAL DEFAULT 0.0
+Success
+Column return_code already exists in order_items
+Column return_status already exists in order_items
+Column return_initiated_at already exists in order_items

@@ -1,0 +1,52 @@
+# Node — tous niveaux
+**/node_modules/
+**/node_modules44/
+frontend/build/
+frontend/.env.local
+frontend/.env.production
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+backend/__pycache__/
+backend/.env
+backend/venv/
+backend/env/
+*.egg-info/
+.pytest_cache/
+
+# Flutter build artifacts (keep source)
+omnicart_flutter/.dart_tool/
+omnicart_flutter/.flutter-plugins
+omnicart_flutter/.flutter-plugins-dependencies
+omnicart_flutter/build/
+omnicart_flutter/.packages
+omnicart_flutter2/.dart_tool/
+omnicart_flutter2/build/
+transporteur_mobile/.dart_tool/
+transporteur_mobile/build/
+transporteur_mobile/.flutter-plugins
+transporteur_mobile/.flutter-plugins-dependencies
+transporteur_mobile/.packages
+
+# Zips / archives
+*.zip
+*.tar.gz
+
+# Logs
+*.log
+backend_restart.log
+
+# Database / backups
+database_backups/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.*
+!.env.example
